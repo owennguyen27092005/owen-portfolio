@@ -276,7 +276,7 @@ export default function App() {
                         </p>
                       </div>
                       <span className="text-[#a1a1a1] text-sm md:text-base shrink-0 md:pt-1">
-                        Expected May 2027
+                        Expected December 2027
                       </span>
                     </div>
                     <p className="text-white font-bold text-lg md:text-xl mt-5">
@@ -293,7 +293,7 @@ export default function App() {
                       </li>
                       <li className="text-white text-base leading-relaxed pl-5 relative timeline-bullet">
                         <strong>Certifications:</strong>{' '}
-                        CFA Level 1 Candidate, Securities Industry Essentials (SIE) Exam Passed, Wall Street Prep Financial & Valuation Modeling, Bloomberg Market Concepts, Bloomberg Finance Fundamentals.
+                        Chartered Financial Analyst (CFA) Level I Candidate, Securities Industry Essentials (SIE) Exam Passed, Wall Street Prep Financial & Valuation Modeling, Bloomberg Market Concepts, Bloomberg Finance Fundamentals.
                       </li>
                     </ul>
                   </div>
