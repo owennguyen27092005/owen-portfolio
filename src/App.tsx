@@ -315,32 +315,6 @@ export default function App() {
           </motion.h2>
 
           <div className="space-y-16">
-              {/* Frontier Airlines */}
-            <motion.div 
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="relative"
-            >
-              <div className="flex items-center gap-4 mb-4">
-                <img
-                  src="/frontier.jpeg"
-                  alt=""
-                  className="h-14 w-14 md:h-16 md:w-16 rounded-lg object-contain shrink-0"
-                  aria-hidden
-                />
-                <div className="flex-grow min-w-0 flex flex-col md:flex-row md:items-start justify-between">
-                  <div>
-                    <h3 className="text-highlight text-2xl md:text-[2rem] font-heading font-semibold">Frontier Airlines</h3>
-                    <div className="text-xl text-white font-medium">Incoming Financial Analyst Intern</div>
-                  </div>
-                  <div className="mt-1 md:mt-0 md:text-right">
-                    <div className="text-white/60 text-base font-normal leading-[1.6] md:leading-[2.6rem]">Denver, CO</div>
-                    <div className="text-white/60 text-base font-normal">Jan 2027 - May 2027</div>
-                  </div>
-                </div>
-              </div>
-            </motion.div>
             {/* Bridge Builder Strategies */}
             <motion.div 
               initial={{ opacity: 0, y: 20 }}
