@@ -496,7 +496,7 @@ export default function App() {
             </motion.div>
 
 
-             {/* NCAA Men's Final Four Analytics Challenge 2026 */}
+             {/* NCAA Final Four Analytics Challenge 2026 */}
             <motion.div 
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
@@ -560,7 +560,7 @@ export default function App() {
                     <ExternalLink className="w-5 h-5" />
                   </a>
                 </div>
-                <p className="text-white/60 text-sm mb-4 italic">Thales–Rheinmetall Merger Analysis</p>
+                <p className="text-white/60 text-sm mb-4 italic">Aerospace & Defense Industry</p>
                 
                 <div className="space-y-4 text-white/80 text-[0.95rem] leading-relaxed mb-6">
                   <p><strong>Context:</strong> Evaluated the strategic and financial feasibility of a proposed $91B merger between Thales and Rheinmetall, focusing on their positioning across the European aerospace and defense market.</p>
@@ -597,13 +597,13 @@ export default function App() {
                       className="h-14 w-14 md:h-16 md:w-16 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
                       aria-hidden
                     />
-                    <h3 className="text-highlight text-xl font-heading font-semibold">CFA Research Challenge 2025-2026 (Team Leader)</h3>
+                    <h3 className="text-highlight text-xl font-heading font-semibold">CFA Research Challenge 2025-2026</h3>
                   </div>
                   <a href="https://drive.google.com/file/d/1GlxQrGDDAZhcFEOLiq0zIOmTGWDGv0Gs/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-[#f97316] transition-colors mt-1 shrink-0" aria-label="View CFA Research Challenge Project">
                     <ExternalLink className="w-5 h-5" />
                   </a>
                 </div>
-                <p className="text-white/60 text-sm mb-4 italic">Allegion plc (NYSE: ALLE) Initiation of Coverage</p>
+                <p className="text-white/60 text-sm mb-4 italic">Security & Protection Services Industry</p>
                 
                 <div className="space-y-4 text-white/80 text-[0.95rem] leading-relaxed mb-6">
                   <p><strong>Context:</strong> Led a team of 5 DePauw students in the CFA Institute’s global equity research competition, managing the research process and evaluating Allegion’s financial performance, competitive position, industry overview, and long-term growth prospects.</p>
