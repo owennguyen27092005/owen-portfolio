@@ -465,7 +465,7 @@ export default function App() {
                     <img
                       src="/DPU.png"
                       alt=""
-                      className="h-12 w-12 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
+                      className="h-14 w-14 md:h-16 md:w-16 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
                       aria-hidden
                     />
                     <h3 className="text-highlight text-xl font-heading font-semibold">AI-Polished Resumes and Bias in Screening Decisions</h3>
@@ -509,7 +509,7 @@ export default function App() {
                     <img
                       src="/ncaa.png"
                       alt=""
-                      className="h-12 w-12 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
+                      className="h-14 w-14 md:h-16 md:w-16 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
                       aria-hidden
                     />
                     <h3 className="text-highlight text-xl font-heading font-semibold">NCAA Men's Final Four Analytics Challenge 2026</h3>
@@ -551,7 +551,7 @@ export default function App() {
                     <img
                       src="/harvard.png"
                       alt=""
-                      className="h-12 w-12 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
+                      className="h-14 w-14 md:h-16 md:w-16 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
                       aria-hidden
                     />
                     <h3 className="text-highlight text-xl font-heading font-semibold">Harvard M&A Global Case Competition 2026</h3>
@@ -594,7 +594,7 @@ export default function App() {
                     <img
                       src="/cfa-logo.png"
                       alt=""
-                      className="h-12 w-12 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
+                      className="h-14 w-14 md:h-16 md:w-16 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
                       aria-hidden
                     />
                     <h3 className="text-highlight text-xl font-heading font-semibold">CFA Research Challenge 2025-2026 (Team Leader)</h3>
