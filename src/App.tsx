@@ -474,22 +474,22 @@ export default function App() {
                     <ExternalLink className="w-5 h-5" />
                   </a>
                 </div>
-                <p className="text-white/60 text-sm mb-4 italic">Research Assistant of Economics Department, Faculty-Supervised Study</p>
+                <p className="text-white/60 text-sm mb-4 italic">Economics Research Assistant | Faculty-Supervised Research</p>
                 
                 <div className="space-y-4 text-white/80 text-[0.95rem] leading-relaxed mb-6">
-                  <p><strong>Context:</strong> Served as research assistant on a behavioral economics study led by an economics faculty member, testing whether AI-polished writing and candidate-origin signals affect how resumes and cover letters are judged in early-stage screening. </p>
-                  <p><strong>Analysis:</strong> Helped build a controlled 2×2 experimental design varying writing source (human-written vs. AI-polished) and candidate signal (domestic vs. international) while holding qualifications, experience, and structure constant, then collected screening ratings through a live survey instrument. </p>
-                  <p><strong>Outcome:</strong> Deployed the survey as a live web application and structured the response data for comparison across conditions to isolate the effect of each variable on evaluator judgment. </p>
+                  <p><strong>Context:</strong> Investigated how AI-polished application materials and candidate-origin signals influence hiring decisions through a faculty-supervised behavioral economics study.</p>
+                  <p><strong>Analysis:</strong> Designed a controlled 2×2 experiment comparing human-written versus AI-polished materials and domestic versus international candidate signals while controlling for qualifications, experience, and application structure.</p>
+                  <p><strong>Outcome:</strong> Developed and deployed a web-based survey and structured response data to support statistical analysis of potential bias in hiring decisions.</p>
                 </div>
               </div>
               <div className="p-6 pt-0 mt-auto">
                 <div className="flex flex-wrap gap-2">
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Market Research</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Data Analysis</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Statistics Modeling</span>
                   <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Behavioral Economics</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Experimental Design</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Statistical Modeling</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Data Analysis</span>
                   <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Survey Methodology</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">LLMs</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Generative AI</span>
                   <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Web Development</span>
                 </div>
               </div>
@@ -518,21 +518,23 @@ export default function App() {
                     <ExternalLink className="w-5 h-5" />
                   </a>
                 </div>
-                <p className="text-white/60 text-sm mb-4 italic">Predictive Modeling for Basketball Tournament Selection & Seeding</p>
+                <p className="text-white/60 text-sm mb-4 italic">Predictive Modeling for Tournament Selection & Seeding</p>
                 
                 <div className="space-y-4 text-white/80 text-[0.95rem] leading-relaxed mb-6">
-                  <p><strong>Context:</strong> Competed against 198 teams to replicate the NCAA tournament committee's selection and seeding decisions using historical data, finishing as a Top 3 finalist.</p>
-                  <p><strong>Analysis:</strong> Built a two-stage predictive analytics system and integrated NCAA, KenPom, and ESPN datasets into a 25-factor analytical framework evaluating team efficiency, strength of schedule, and performance quality.</p>
-                  <p><strong>Outcome:</strong> Achieved 98.0% ROC AUC and 83.6% F1 accuracy on participant classification, and identified the strongest drivers behind qualification and seeding by analyzing committee decision patterns across teams, seasons, and competitive benchmarks.</p>
+                  <p><strong>Context:</strong> Finished as a Top 3 finalist among 198 teams nationwide in a competition designed to replicate the NCAA tournament committee’s selection and seeding decisions.</p>
+                  <p><strong>Analysis:</strong> Co-developed a two-stage predictive modeling system using XGBoost and CatBoost, integrating approximately 1,350 historical team-season observations from NCAA, KenPom, and ESPN.</p>
+                  <p><strong>Outcome:</strong> Achieved a test ROC-AUC of 98.01% and an F1 score of 83.6% for tournament qualification prediction. Applied SHAP analysis to identify the most influential performance factors behind model predictions.</p>
                 </div>
               </div>
               <div className="p-6 pt-0 mt-auto">
                 <div className="flex flex-wrap gap-2">
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Predictive Modeling</span>
                   <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Python</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Data Analysis</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Statistics Modeling</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Data Collection & Organization</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Machine Learning</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Predictive Modeling</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Statistical Modeling</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Feature Engineering</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Data Integration</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Model Evaluation</span>
                 </div>
               </div>
             </motion.div>
@@ -560,21 +562,22 @@ export default function App() {
                     <ExternalLink className="w-5 h-5" />
                   </a>
                 </div>
-                <p className="text-white/60 text-sm mb-4 italic">Aerospace & Defense Industry</p>
+                <p className="text-white/60 text-sm mb-4 italic">Aerospace & Defense | M&A Advisory</p>
                 
                 <div className="space-y-4 text-white/80 text-[0.95rem] leading-relaxed mb-6">
-                  <p><strong>Context:</strong> Evaluated the strategic and financial feasibility of a proposed $91B merger between Thales and Rheinmetall, focusing on their positioning across the European aerospace and defense market.</p>
-                  <p><strong>Analysis:</strong> Assessed vertical integration opportunities, operational synergies, and recurring-revenue potential. Developed a cross-selling framework using Rheinmetall’s $76B defense backlog and analyzed modernization and digital-upgrade opportunities. Also performed peer benchmarking and WACC sensitivity analysis to evaluate transaction pricing and financing capacity.</p>
-                  <p><strong>Outcome:</strong> Identified potential value from expanded recurring revenue and stronger defense-market positioning, while highlighting key risks related to the acquisition premium, financing constraints, and post-merger integration.</p>
+                  <p><strong>Context:</strong> Evaluated the strategic rationale and financial feasibility of a hypothetical merger between Thales and Rheinmetall within the European aerospace and defense industry.</p>
+                  <p><strong>Analysis:</strong> Assessed operational synergies, vertical integration, cross-selling opportunities, and recurring revenue potential. Conducted company valuation, comparable company analysis, peer benchmarking, and WACC sensitivity analysis to evaluate transaction feasibility.</p>
+                  <p><strong>Outcome:</strong> Identified approximately $126.6 million in projected R&D cost savings and potential strategic benefits while assessing acquisition pricing, financing constraints, and post-merger integration risks.</p>
                 </div>
               </div>
               <div className="p-6 pt-0 mt-auto">
                 <div className="flex flex-wrap gap-2">
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">M&A</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Valuation</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Mergers & Acquisitions</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Business Valuation</span>
                   <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Financial Modeling</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Company Analysis</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Strategy Analysis</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Due Diligence</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Synergy Analysis</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Corporate Strategy</span>
                 </div>
               </div>
             </motion.div>
@@ -597,27 +600,28 @@ export default function App() {
                       className="h-14 w-14 md:h-16 md:w-16 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
                       aria-hidden
                     />
-                    <h3 className="text-highlight text-xl font-heading font-semibold">CFA Research Challenge 2025-2026</h3>
+                    <h3 className="text-highlight text-xl font-heading font-semibold">CFA Research Challenge 2025-2026 (Team Leader)</h3>
                   </div>
                   <a href="https://drive.google.com/file/d/1GlxQrGDDAZhcFEOLiq0zIOmTGWDGv0Gs/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-[#f97316] transition-colors mt-1 shrink-0" aria-label="View CFA Research Challenge Project">
                     <ExternalLink className="w-5 h-5" />
                   </a>
                 </div>
-                <p className="text-white/60 text-sm mb-4 italic">Security & Protection Services Industry</p>
+                <p className="text-white/60 text-sm mb-4 italic">Equity Research & Valuation | Allegion (NYSE: ALLE)</p>
                 
                 <div className="space-y-4 text-white/80 text-[0.95rem] leading-relaxed mb-6">
-                  <p><strong>Context:</strong> Led a team of 5 DePauw students in the CFA Institute’s global equity research competition, managing the research process and evaluating Allegion’s financial performance, competitive position, industry overview, and long-term growth prospects.</p>
-                  <p><strong>Analysis:</strong> Built a valuation supported by financial-statement analysis and long-term operating assumptions. Projected approximately 6% revenue CAGR and margin expansion based on pricing power, operating leverage, digital transformation, and recurring-revenue growth. Conducted peer benchmarking, ESG analysis, and industry research to test the investment thesis and downside risks.</p>
-                  <p><strong>Outcome:</strong> Issued a BUY recommendation with a $199 target price, representing 20.6% projected upside, and presented the findings through a professional equity-research report.</p>
+                  <p><strong>Context:</strong> Led a five-member DePauw University team in the CFA Institute Research Challenge, evaluating Allegion’s financial performance, competitive positioning, and long-term growth prospects.</p>
+                  <p><strong>Analysis:</strong> Developed an equity valuation using discounted cash flow (DCF), comparable company analysis, financial forecasting, industry research, and ESG assessment. Projected approximately 6% annualized revenue growth based on long-term operating assumptions.</p>
+                  <p><strong>Outcome:</strong> Delivered a BUY recommendation with a $199 target price, representing 20.6% projected upside at the time of analysis, supported by a comprehensive equity research report.</p>
                 </div>
               </div>
               <div className="p-6 pt-0 mt-auto">
                 <div className="flex flex-wrap gap-2">
                   <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Equity Research</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Market Research</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Valuation</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">DCF Valuation</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Financial Statement Analysis</span>
                   <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Financial Modeling</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">ESG</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Industry Research</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">ESG Analysis</span>
                 </div>
               </div>
             </motion.div>
