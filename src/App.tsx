@@ -600,7 +600,7 @@ export default function App() {
                       className="h-14 w-14 md:h-16 md:w-16 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
                       aria-hidden
                     />
-                    <h3 className="text-highlight text-xl font-heading font-semibold">CFA Research Challenge 2025-2026 (Team Leader)</h3>
+                    <h3 className="text-highlight text-xl font-heading font-semibold">CFA Research Challenge 2025-2026</h3>
                   </div>
                   <a href="https://drive.google.com/file/d/1GlxQrGDDAZhcFEOLiq0zIOmTGWDGv0Gs/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-[#f97316] transition-colors mt-1 shrink-0" aria-label="View CFA Research Challenge Project">
                     <ExternalLink className="w-5 h-5" />
