@@ -388,13 +388,13 @@ export default function App() {
               
               <ul className="mt-6 pl-5 border-l-2 border-white/10 ml-2 space-y-4">
                 <li className="text-white/80 text-lg pl-6 relative timeline-bullet">
-                  Supported credit evaluation and financing decisions for $2.5M in syndicated loan facilities by analyzing borrower financial performance, operational expansion plans, and repayment capacity for foreign-invested manufacturers in Vietnam
+                  Evaluated $2.5M in syndicated loan exposure across 2 manufacturing borrowers by assessing financial performance, liquidity, leverage, and debt repayment capacity to support credit underwriting
                 </li>
                 <li className="text-white/80 text-lg pl-6 relative timeline-bullet">
-                  Assessed long-term financial sustainability under 5-year lending structures by building cash flow projections and evaluating working capital needs, DSCR, interest coverage, and free cash flow resilience across multiple business scenarios
+                  Identified $300K in potential debt repayment shortfalls under downside operating scenarios by developing 5-year cash flow projections and stress-testing debt service and interest coverage ratios through Excel modeling
                 </li>
                 <li className="text-white/80 text-lg pl-6 relative timeline-bullet">
-                  Contributed to senior bankers (BM, VP) discussions by synthesizing financial analysis, borrower risk factors, and covenant monitoring insights into materials used for internal approval and lending recommendation processes
+                  Shortened credit assessment turnaround time by 25% through standardization of financial statement analysis, borrower risk assessments, and credit recommendation reports by using AI tools (ChatGPT, Claude) for senior management
                 </li>
               </ul>
             </motion.div>
@@ -427,13 +427,13 @@ export default function App() {
               
               <ul className="mt-6 pl-5 border-l-2 border-white/10 ml-2 space-y-4">
                 <li className="text-white/80 text-lg pl-6 relative timeline-bullet">
-                  Identified sector concentration risk across 2 client accounts totaling approximately $100K in AUM by analyzing holdings and sector weights, supporting advisors’ review of diversification opportunities
+                  Supported portfolio monitoring across 6 client accounts representing approximately $450K in assets through investment performance analysis, sector exposure assessment, and portfolio risk evaluation
                 </li>
                 <li className="text-white/80 text-lg pl-6 relative timeline-bullet">
-                  Produced weekly research covering 5 banking companies by evaluating earnings growth, net interest margins, and nonperforming loan ratios, highlighting profitability trends and credit quality concerns for portfolio reviews
+                  Conducted weekly fundamental equity research across 5 publicly listed banks, analyzing earnings performance, financial statements, profitability, valuation multiples, and market trends
                 </li>
                 <li className="text-white/80 text-lg pl-6 relative timeline-bullet">
-                  Reduced reporting turnaround time by 30% by standardizing three templates and streamlining AI-assisted data extraction, while validating figures before client delivery
+                  Reduced investment reporting turnaround time by 30% through development of 3 standardized Excel reporting templates, improving financial data consolidation and portfolio monitoring efficiency
                 </li>
               </ul>
             </motion.div>
