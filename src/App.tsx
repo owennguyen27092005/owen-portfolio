@@ -512,7 +512,7 @@ export default function App() {
                       className="h-14 w-14 md:h-16 md:w-16 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
                       aria-hidden
                     />
-                    <h3 className="text-highlight text-xl font-heading font-semibold">NCAA Men's Final Four Analytics Challenge 2026</h3>
+                    <h3 className="text-highlight text-xl font-heading font-semibold">NCAA Final Four Analytics Challenge 2026</h3>
                   </div>
                   <a href="https://drive.google.com/file/d/1zC_kRTKLp5sApitxIUSA2WrcNOvZl0aV/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-[#f97316] transition-colors mt-1 shrink-0" aria-label="View NCAA Analytics Project">
                     <ExternalLink className="w-5 h-5" />
