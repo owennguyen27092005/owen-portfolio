@@ -460,9 +460,17 @@ export default function App() {
               className="flex-none w-[340px] md:w-[400px] snap-start bg-white/5 rounded-xl border border-white/10 transition-all duration-300 hover:-translate-y-2 hover:border-white/20 hover:shadow-[0_8px_20px_rgba(0,0,0,0.2)] overflow-hidden flex flex-col"
             >
               <div className="p-6 flex-grow">
-                <div className="flex justify-between items-start mb-2">
-                  <h3 className="text-highlight text-xl font-heading font-semibold">AI-Polished Resumes and Bias in Screening Decisions</h3>
-                  <a href="https://hiring-bias-survey.vercel.app" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-[#f97316] transition-colors mt-1" aria-label="View Harvard M&A Global Case Project">
+                <div className="flex justify-between items-start gap-3 mb-2">
+                  <div className="flex items-center gap-3 min-w-0">
+                    <img
+                      src="/DPU.png"
+                      alt=""
+                      className="h-12 w-12 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
+                      aria-hidden
+                    />
+                    <h3 className="text-highlight text-xl font-heading font-semibold">AI-Polished Resumes and Bias in Screening Decisions</h3>
+                  </div>
+                  <a href="https://hiring-bias-survey.vercel.app" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-[#f97316] transition-colors mt-1 shrink-0" aria-label="View Hiring Bias Study">
                     <ExternalLink className="w-5 h-5" />
                   </a>
                 </div>
@@ -496,9 +504,17 @@ export default function App() {
               className="flex-none w-[340px] md:w-[400px] snap-start bg-white/5 rounded-xl border border-white/10 transition-all duration-300 hover:-translate-y-2 hover:border-white/20 hover:shadow-[0_8px_20px_rgba(0,0,0,0.2)] overflow-hidden flex flex-col"
             >
               <div className="p-6 flex-grow">
-                <div className="flex justify-between items-start mb-2">
-                  <h3 className="text-highlight text-xl font-heading font-semibold">NCAA Men's Final Four Analytics Challenge 2026</h3>
-                  <a href="https://drive.google.com/file/d/1zC_kRTKLp5sApitxIUSA2WrcNOvZl0aV/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-[#f97316] transition-colors mt-1" aria-label="View Harvard M&A Global Case Project">
+                <div className="flex justify-between items-start gap-3 mb-2">
+                  <div className="flex items-center gap-3 min-w-0">
+                    <img
+                      src="/ncaa.png"
+                      alt=""
+                      className="h-12 w-12 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
+                      aria-hidden
+                    />
+                    <h3 className="text-highlight text-xl font-heading font-semibold">NCAA Men's Final Four Analytics Challenge 2026</h3>
+                  </div>
+                  <a href="https://drive.google.com/file/d/1zC_kRTKLp5sApitxIUSA2WrcNOvZl0aV/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-[#f97316] transition-colors mt-1 shrink-0" aria-label="View NCAA Analytics Project">
                     <ExternalLink className="w-5 h-5" />
                   </a>
                 </div>
@@ -530,13 +546,21 @@ export default function App() {
               className="flex-none w-[340px] md:w-[400px] snap-start bg-white/5 rounded-xl border border-white/10 transition-all duration-300 hover:-translate-y-2 hover:border-white/20 hover:shadow-[0_8px_20px_rgba(0,0,0,0.2)] overflow-hidden flex flex-col"
             >
               <div className="p-6 flex-grow">
-                <div className="flex justify-between items-start mb-2">
-                  <h3 className="text-highlight text-xl font-heading font-semibold">Harvard M&A Global Case Competition 2026</h3>
-                  <a href="https://drive.google.com/file/d/1PbO0nRUT8csDDOv5L4w-RdhxvUTqfimM/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-[#f97316] transition-colors mt-1" aria-label="View Harvard M&A Global Case Project">
+                <div className="flex justify-between items-start gap-3 mb-2">
+                  <div className="flex items-center gap-3 min-w-0">
+                    <img
+                      src="/harvard.png"
+                      alt=""
+                      className="h-12 w-12 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
+                      aria-hidden
+                    />
+                    <h3 className="text-highlight text-xl font-heading font-semibold">Harvard M&A Global Case Competition 2026</h3>
+                  </div>
+                  <a href="https://drive.google.com/file/d/1PbO0nRUT8csDDOv5L4w-RdhxvUTqfimM/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-[#f97316] transition-colors mt-1 shrink-0" aria-label="View Harvard M&A Global Case Project">
                     <ExternalLink className="w-5 h-5" />
                   </a>
                 </div>
-                <p className="text-white/60 text-sm mb-4 italic">Aerospace & Defense Industry</p>
+                <p className="text-white/60 text-sm mb-4 italic">Thales–Rheinmetall Merger Analysis</p>
                 
                 <div className="space-y-4 text-white/80 text-[0.95rem] leading-relaxed mb-6">
                   <p><strong>Context:</strong> Evaluated the strategic and financial feasibility of a proposed $91B merger between Thales and Rheinmetall, focusing on their positioning across the European aerospace and defense market.</p>
@@ -565,13 +589,21 @@ export default function App() {
               className="flex-none w-[340px] md:w-[400px] snap-start bg-white/5 rounded-xl border border-white/10 transition-all duration-300 hover:-translate-y-2 hover:border-white/20 hover:shadow-[0_8px_20px_rgba(0,0,0,0.2)] overflow-hidden flex flex-col"
             >
               <div className="p-6 flex-grow">
-                <div className="flex justify-between items-start mb-2">
-                  <h3 className="text-highlight text-xl font-heading font-semibold">CFA Research Challenge 2025-2026 (Team Leader)</h3>
-                  <a href="https://drive.google.com/file/d/1GlxQrGDDAZhcFEOLiq0zIOmTGWDGv0Gs/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-[#f97316] transition-colors mt-1" aria-label="View CFA Research Challenge Project">
+                <div className="flex justify-between items-start gap-3 mb-2">
+                  <div className="flex items-center gap-3 min-w-0">
+                    <img
+                      src="/cfa-logo.png"
+                      alt=""
+                      className="h-12 w-12 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
+                      aria-hidden
+                    />
+                    <h3 className="text-highlight text-xl font-heading font-semibold">CFA Research Challenge 2025-2026 (Team Leader)</h3>
+                  </div>
+                  <a href="https://drive.google.com/file/d/1GlxQrGDDAZhcFEOLiq0zIOmTGWDGv0Gs/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-[#f97316] transition-colors mt-1 shrink-0" aria-label="View CFA Research Challenge Project">
                     <ExternalLink className="w-5 h-5" />
                   </a>
                 </div>
-                <p className="text-white/60 text-sm mb-4 italic">Security & Protection Services Industry</p>
+                <p className="text-white/60 text-sm mb-4 italic">Allegion plc (NYSE: ALLE) Initiation of Coverage</p>
                 
                 <div className="space-y-4 text-white/80 text-[0.95rem] leading-relaxed mb-6">
                   <p><strong>Context:</strong> Led a team of 5 DePauw students in the CFA Institute’s global equity research competition, managing the research process and evaluating Allegion’s financial performance, competitive position, industry overview, and long-term growth prospects.</p>
