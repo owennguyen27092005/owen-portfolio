@@ -536,7 +536,7 @@ export default function App() {
                     <ExternalLink className="w-5 h-5" />
                   </a>
                 </div>
-                <p className="text-white/60 text-sm mb-4 italic">Thales–Rheinmetall Merger Analysis</p>
+                <p className="text-white/60 text-sm mb-4 italic">Aerospace & Defense Industry</p>
                 
                 <div className="space-y-4 text-white/80 text-[0.95rem] leading-relaxed mb-6">
                   <p><strong>Context:</strong> Evaluated the strategic and financial feasibility of a proposed $91B merger between Thales and Rheinmetall, focusing on their positioning across the European aerospace and defense market.</p>
@@ -571,7 +571,7 @@ export default function App() {
                     <ExternalLink className="w-5 h-5" />
                   </a>
                 </div>
-                <p className="text-white/60 text-sm mb-4 italic">Allegion plc (NYSE: ALLE) Initiation of Coverage</p>
+                <p className="text-white/60 text-sm mb-4 italic">Security & Protection Services Industry</p>
                 
                 <div className="space-y-4 text-white/80 text-[0.95rem] leading-relaxed mb-6">
                   <p><strong>Context:</strong> Led a team of 5 DePauw students in the CFA Institute’s global equity research competition, managing the research process and evaluating Allegion’s financial performance, competitive position, industry overview, and long-term growth prospects.</p>
