@@ -501,13 +501,13 @@ export default function App() {
                       className="h-14 w-14 md:h-16 md:w-16 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
                       aria-hidden
                     />
-                    <h3 className="text-highlight text-xl font-heading font-semibold">Pathly – AI-Powered Career Intelligence Platform</h3>
+                    <h3 className="text-highlight text-xl font-heading font-semibold">Pathly | Career Intelligence</h3>
                   </div>
                   <a href="https://pathly-tech.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-[#f97316] transition-colors mt-1 shrink-0" aria-label="View Pathly">
                     <ExternalLink className="w-5 h-5" />
                   </a>
                 </div>
-                <p className="text-white/60 text-sm mb-4 italic">Founder | AI Product Development & Workforce Innovation</p>
+                <p className="text-white/60 text-sm mb-4 italic">Founder | AI Engineering & Product Development</p>
                 
                 <div className="space-y-4 text-white/80 text-[0.95rem] leading-relaxed mb-6">
                   <p><strong>Context:</strong> Founded Pathly to address recruiting barriers faced by international students and students from non-target universities, using AI to bridge the gap between education and employment.</p>
