@@ -485,7 +485,7 @@ export default function App() {
           </motion.h2>
 
           <div className="flex md:justify-start gap-6 overflow-x-auto snap-x snap-mandatory hide-scrollbar py-8 px-4 -mx-4">
-              {/* AI-Polished Resumes and Bias in Screening Decisions */}
+              {/* Pathly */}
             <motion.div 
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
@@ -496,34 +496,35 @@ export default function App() {
                 <div className="flex justify-between items-start gap-3 mb-2">
                   <div className="flex items-center gap-3 min-w-0">
                     <img
-                      src="/DPU.png"
+                      src="/pathly.png"
                       alt=""
                       className="h-14 w-14 md:h-16 md:w-16 rounded-lg object-contain shrink-0 border border-white/10 bg-white p-1"
                       aria-hidden
                     />
-                    <h3 className="text-highlight text-xl font-heading font-semibold">AI-Polished Resumes and Bias in Screening Decisions</h3>
+                    <h3 className="text-highlight text-xl font-heading font-semibold">Pathly – AI-Powered Career Intelligence Platform</h3>
                   </div>
-                  <a href="https://hiring-bias-survey.vercel.app" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-[#f97316] transition-colors mt-1 shrink-0" aria-label="View Hiring Bias Study">
+                  <a href="https://pathly-tech.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-[#f97316] transition-colors mt-1 shrink-0" aria-label="View Pathly">
                     <ExternalLink className="w-5 h-5" />
                   </a>
                 </div>
-                <p className="text-white/60 text-sm mb-4 italic">Economics Research Assistant | Faculty-Supervised Research</p>
+                <p className="text-white/60 text-sm mb-4 italic">Founder | AI Product Development & Workforce Innovation</p>
                 
                 <div className="space-y-4 text-white/80 text-[0.95rem] leading-relaxed mb-6">
-                  <p><strong>Context:</strong> Investigated how AI-polished application materials and candidate-origin signals influence hiring decisions through a faculty-supervised behavioral economics study.</p>
-                  <p><strong>Analysis:</strong> Designed a controlled 2×2 experiment comparing human-written versus AI-polished materials and domestic versus international candidate signals while controlling for qualifications, experience, and application structure.</p>
-                  <p><strong>Outcome:</strong> Developed and deployed a web-based survey and structured response data to support statistical analysis of potential bias in hiring decisions.</p>
+                  <p><strong>Context:</strong> Founded Pathly to address recruiting barriers faced by international students and students from non-target universities, using AI to bridge the gap between education and employment.</p>
+                  <p><strong>Development:</strong> Architected an AI-powered career platform integrating resume optimization, a 6-dimensional assessment framework, weighted job-matching algorithms, personalized skill gap analysis, and employer-designed learning programs.</p>
+                  <p><strong>Outcome:</strong> Launched a web application on Vercel featuring three core career tools and an employer-driven talent development framework designed to identify future candidates through practical business projects.</p>
                 </div>
               </div>
               <div className="p-6 pt-0 mt-auto">
                 <div className="flex flex-wrap gap-2">
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Behavioral Economics</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Experimental Design</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Statistical Modeling</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Data Analysis</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Survey Methodology</span>
                   <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Generative AI</span>
-                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Web Development</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Large Language Models</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Prompt Engineering</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Natural Language Processing</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Algorithm Design</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Full-Stack Development</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Product Development</span>
+                  <span className="bg-white/5 text-white/70 px-3 py-1 rounded-full text-xs border border-white/10">Cloud Deployment</span>
                 </div>
               </div>
             </motion.div>
